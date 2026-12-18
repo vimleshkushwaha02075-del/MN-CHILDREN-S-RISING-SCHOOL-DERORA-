@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MN Children's Rising School Derora</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8ff;
+    color: #222;
+}
+
+header {
+    background: #073b78;
+    color: white;
+    padding: 22px 12px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 25px;
+}
+
+header p {
+    margin-top: 8px;
+    color: #dceaff;
+}
+
+nav {
+    background: #052b59;
+    padding: 14px 5px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 8px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    background: #1676d2;
+    border-radius: 5px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #0755a4, #19a6d2);
+    color: white;
+    text-align: center;
+    padding: 75px 15px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.hero a {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 12px 22px;
+    background: white;
+    color: #0755a4;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+section {
+    padding: 45px 18px;
+    text-align: center;
+}
+
+section h2 {
+    color: #0755a4;
+    margin-bottom: 20px;
+    font-size: 27px;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    width: 230px;
+    padding: 25px 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.card h3 {
+    color: #0755a4;
+    margin-bottom: 12px;
+}
+
+.icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.alt {
+    background: #e7f2ff;
+}
+
+.gallery-box {
+    background: white;
+    border-radius: 12px;
+    width: 230px;
+    min-height: 145px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.gallery-box span {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.contact {
+    background: #073b78;
+    color: white;
+}
+
+.contact h2 {
+    color: white;
+}
+
+footer {
+    background: #052b59;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    line-height: 1.8;
+}
+
+@media(max-width: 500px) {
+    header h1 {
+        font-size: 20px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 7px 5px;
+    }
+
+    .card, .gallery-box {
+        width: 100%;
+        max-width: 330px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MN CHILDREN'S RISING SCHOOL</h1>
+    <p>DERORA</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#classes">Classes</a>
+    <a href="#teachers">Teachers</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+    <h2>Welcome To Our School</h2>
+    <p>MN Children's Rising School, Derora</p>
+    <p>Learning Today, Leading Tomorrow!</p>
+    <a href="#about">Explore Our School</a>
+</div>
+
+<section id="about">
+    <h2>About Our School</h2>
+    <p>
+        Welcome to MN Children's Rising School, Derora.
+        This website is a place to learn about our school,
+        its classes, teachers and activities.
+    </p>
+</section>
+
+<section class="alt" id="classes">
+    <h2>Our Classes</h2>
+    <p>Our classes and academic information</p>
+
+    <div class="cards">
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>Primary Classes</h3>
+            <p>Classes 1 to 5</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>Middle Classes</h3>
+            <p>Classes 6 to 8</p>
+        </div>
+    </div>
+    <p style="margin-top:15px;font-size:13px;">
+        Edit the class details according to the school's actual offerings.
+    </p>
+</section>
+
+<section id="teachers">
+    <h2>Our Teachers</h2>
+
+    <div class="cards">
+        <div class="card">
+            <div class="icon">👨‍🏫</div>
+            <h3>Teacher 1</h3>
+            <p>Add teacher's name here.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">👩‍🏫</div>
+            <h3>Teacher 2</h3>
+            <p>Add teacher's name here.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">👨‍🏫</div>
+            <h3>Teacher 3</h3>
+            <p>Add teacher's name here.</p>
+        </div>
+    </div>
+</section>
+
+<section class="alt" id="gallery">
+    <h2>School Gallery</h2>
+    <p>School photos and activities</p>
+
+    <div class="cards">
+        <div class="gallery-box">
+            <span>🏫</span>
+            <h3>School Building</h3>
+            <p>Add actual school photo here.</p>
+        </div>
+
+        <div class="gallery-box">
+            <span>📖</span>
+            <h3>Classroom</h3>
+            <p>Add classroom photo here.</p>
+        </div>
+
+        <div class="gallery-box">
+            <span>⚽</span>
+            <h3>Sports Activities</h3>
+            <p>Add sports photo here.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p><strong>School:</strong> MN Children's Rising School</p>
+    <p><strong>Location:</strong> Derora</p>
+    <p><strong>Website:</strong> School Information Website</p>
+    <p style="margin-top:15px;">
+        Add the school's verified phone number and full address here.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 MN Children's Rising School, Derora</p>
+    <p>All Rights Reserved.</p>
+    <p>Designed with HTML, CSS and JavaScript</p>
+</footer>
+
+</body>
+</html>
